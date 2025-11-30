@@ -1,0 +1,21 @@
+agent_id,agent_name,team,location,join_date
+1,Agent_1,L1,Pune,2021-10-18
+2,Agent_2,L2,Mumbai,2024-01-29
+3,Agent_3,L2,Pune,2022-09-06
+4,Agent_4,L1,Chennai,2025-10-18
+5,Agent_5,App Support,Mumbai,2023-02-20
+6,Agent_6,L1,Mumbai,2024-03-09
+7,Agent_7,Infra,Pune,2023-07-26
+8,Agent_8,L1,Pune,2024-07-09
+9,Agent_9,L2,Pune,2023-06-01
+10,Agent_10,L2,Pune,2025-04-09
+11,Agent_11,L2,Chennai,2022-09-27
+12,Agent_12,Infra,Pune,2022-08-06
+13,Agent_13,L2,Mumbai,2025-09-01
+14,Agent_14,App Support,Pune,2022-01-29
+15,Agent_15,L1,Mumbai,2023-02-04
+16,Agent_16,Infra,Chennai,2021-11-20
+17,Agent_17,App Support,Pune,2022-05-05
+18,Agent_18,L2,Mumbai,2022-09-09
+19,Agent_19,App Support,Pune,2023-05-26
+20,Agent_20,App Support,Mumbai,2024-10-07

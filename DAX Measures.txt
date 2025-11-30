@@ -1,0 +1,20 @@
+DAX Measures Used in Project
+
+
+Total Tickets = COUNT(Tickets[ticket_id])
+
+Resolved Tickets = CALCULATE(COUNT(Tickets[ticket_id]), Tickets[status] = "Resolved")
+
+Backlog Tickets = CALCULATE(COUNT(Tickets[ticket_id]), Tickets[status] = "Backlog")
+
+SLA % = DIVIDE(
+    CALCULATE(COUNT(Tickets[ticket_id]), Tickets[sla_met] = 1),
+    [Total Tickets],
+    0
+)
+
+CSAT Average = AVERAGE(Tickets[csat_score])
+
+Tickets by Category = COUNT(Tickets[category])
+
+Tickets by Agent = COUNT(Tickets[agent_name])
